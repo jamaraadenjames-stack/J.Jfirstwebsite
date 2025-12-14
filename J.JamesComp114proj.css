@@ -1,0 +1,278 @@
+    /* Horizontal Nav */    
+    .horizontal-nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      background-color: #333;
+      display: flex;
+      box-shadow: 6px 6px 0px #000;
+      
+    }
+
+    .horizontal-nav li {
+      margin: 0;
+    }
+
+    .horizontal-nav li a {
+      display: block;
+      padding: 14px 20px;
+      color: white;
+      text-decoration: none;
+      margin: 0px;
+    }
+
+    .horizontal-nav li a:hover {
+      background-color: #555;
+    }
+
+    /* Vertical Nav */
+    .vertical-nav {
+      width: 200px;
+      background-color: #f4f4f4;
+      padding: 0;
+    }
+
+    .vertical-nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .vertical-nav li a {
+      display: block;
+      padding: 10px;
+      color: #333;
+      text-decoration: none;
+    }
+
+    .vertical-nav li a:hover {
+      background-color: #ddd;
+    }
+
+    #JPH1 {
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+        text-shadow: 100px, 100px #333;
+    }
+
+        .name-tag {
+      display: inline-block;
+      width: 300px;              /* fixed width for the tag */
+      height: 180px;             /* fixed height for the tag */
+      background-color: #ff0044; /* bold comic red */
+      border: 4px solid #000;
+      border-radius: 30px;
+      box-shadow: 6px 6px 0px #000;
+      transform: rotate(-2deg);
+      text-align: center;
+      position: relative;        /* allows inner box to stretch */
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    .name-tag h2 {
+      margin: 10px 0;
+      font-size: 22px;
+      text-decoration: underline; /* underline "My name is:" */
+    }
+
+    .name-tag p {
+      height: 90px;
+      position: absolute;
+      bottom: 10px;              /* close to bottom edge */
+      left: 10px;                /* close to left edge */
+      right: 10px;               /* close to right edge */
+      background-color: #fff;    /* white box */
+      border: 3px solid #000;
+      border-bottom-left-radius: 16px;
+      border-bottom-right-radius: 16px;
+      margin: 0;
+      padding: 10px;
+      font-size: 32px;
+      font-family: 'Bangers', cursive; /* comic-style font */
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #000;
+    }
+
+.name-tag:hover {
+  transform: rotate(5deg) scale(1.05); /* tilt + slight zoom */
+}
+
+#homepage {
+  position: absolute;
+  top: 100px;
+  right: 30px;
+  width: 650px;                 /* slightly wider */
+  height: 250px;                /* taller for more space */
+
+  background: linear-gradient(135deg, #000 60%, #222); /* subtle gradient */
+  color: orange;
+  letter-spacing: 3px;          /* more spacing between letters */
+
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: large;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  border: 3px solid orange;     /* highlight border */
+  border-radius: 12px;          /* rounded corners */
+  box-shadow: 8px 8px 15px rgba(0,0,0,0.7); /* depth shadow */
+  
+  padding: 40px;                /* more breathing room inside */
+  margin: 40px;                 /* spacing outside the box */
+  line-height: 1.8;             /* more vertical spacing for text */
+}
+
+#JPB {
+    background-image:url(whiteback.jpg) ;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+#JPB2 {
+    background-image:url(whiteback.jpg) ;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+.my-photo {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #000;
+  box-shadow: 4px 4px 10px rgba(0,0,0,0.5);
+  object-position: 100% 1%;
+
+  margin-top: 20x;   /* pushes it down */
+  margin-left: 50px;  /* pushes it right */
+}
+
+#aboutMe {
+  max-width: 600px;                 /* keeps text at a readable width */
+  margin: 40px auto;                /* centers the box with space around */
+  padding: 30px;                    /* breathing room inside */
+  
+  background: linear-gradient(135deg, #f9f9f9, #eaeaea); /* soft gradient */
+  color: #333;                      /* dark text for readability */
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;                 /* neat spacing between lines */
+  text-align: center;               /* centers the paragraph */
+  
+  border: 2px solid #ccc;           /* subtle border */
+  border-radius: 12px;              /* rounded corners */
+  box-shadow: 6px 6px 12px rgba(0,0,0,0.2); /* soft shadow */
+  border-color: #ff0044;
+
+}
+
+#education {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #f9f9f9, #eaeaea);
+  border: 2px solid #ff0044;
+  border-radius: 12px;
+  box-shadow: 6px 6px 12px rgba(0,0,0,0.2);
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+#education h3 {
+  color: #ff0044;
+  margin-top: 20px;
+}
+
+#futurecareer {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #f9f9f9, #eaeaea);
+  border: 2px solid #ff0044;
+  border-radius: 12px;
+  box-shadow: 6px 6px 12px rgba(0,0,0,0.2);
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Scoping styles to the contact page body */
+#contact-page-body h1.page-header-title {
+    font-family: "Tektur", sans-serif;
+    text-shadow: 2px 2px #1e1bf9;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Add a black border to all section boxes (thicker as requested) */
+#contact-details-section,
+#contact-form-section {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    /* Set borders to thick black (3px) */
+    border: 3px solid black; 
+}
+
+/* Form Styling */
+#contactForm label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Add a black border to all input and textarea boxes */
+#contactForm input,
+#contactForm textarea,
+#contactForm button {
+    width: 100%;
+    padding: 10px;
+    /* Set input borders to black and thicker (2px) */
+    border: 2px solid black; 
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+#contactForm button {
+    background-color: #ff0044;
+    color: white;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+#contactForm button:hover {
+    background-color: #e6003d;
+}
+
+/* Styling for the small icons */
+.icon-small {
+    font-size: 18px; /* Standard text size */
+    margin-right: 8px;
+    color: #ff0044; /* Use your theme color for consistency */
+}
+
+.contact-info-icons-container p {
+    text-align: left;
+}
+
+.logo-img {
+    vertical-align: middle; /* Aligns the center of the image with the center of the text */
+    margin-right: 8px;
+    /* width and height are already set in HTML, but you can override here if needed */
+}

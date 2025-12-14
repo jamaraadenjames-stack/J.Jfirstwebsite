@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Contact</title>
+    <link rel="stylesheet" href="J.JamesComp114proj.css">
+    <link href="fonts.googleapis.com" rel="stylesheet">
+    <!-- Font Awesome library link is now removed -->
+</head>
+
+<body id="contact-page-body">
+
+<div class="horizontal-nav">
+    <ul>
+        <li><a href="index2.html">Homepage</a></li>
+        <li><a href="Aboutme.html">About Me</a></li>
+        <li><a href="Education.html">Education</a></li>
+        <li><a href="Futurecareer.html">Future Career</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+    </ul>
+</div>
+
+<main>
+    <h1 class="page-header-title">Get In Touch</h1>
+
+    <section id="contact-details-section">
+        <h2>Contact Information & Socials</h2>
+        <p>Feel free to reach out via the methods below:</p>
+        
+        <div class="contact-info-icons-container">
+            <p>
+                <!-- Email Logo using <img> tag -->
+                <img src="gmail.png" alt="Email logo" class="logo-img" width="20" height="20">
+                Email: <a href="mailto:jamaraadenjames@gmail.com">jamaraadenjames@gmail.com</a>
+            </p>
+            <p>
+                <!-- WhatsApp Logo using <img> tag -->
+                <img src="whats.jpg" alt="WhatsApp logo" class="logo-img" width="20" height="20">
+                Phone/WhatsApp: <a href="wa.me" target="_blank">1-767-315-7303</a>
+            </p>
+            <p>
+                <!-- Instagram Logo using <img> tag -->
+                <img src="insta.jpg" alt="Instagram logo" class="logo-img" width="20" height="20">
+                Instagram: <a href="www.instagram.com" target="_blank">@j_to__j</a>
+            </p>
+        </div>
+    </section>
+
+    <section id="contact-form-section">
+        <h2>Send a Message</h2>
+        <form id="contactForm" onsubmit="return validateForm()">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required placeholder="Your Name">
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required placeholder="J.James@gmail.com">
+            
+            <label for="subject">Subject:</label>
+            <input type="text" id="subject" name="subject" required placeholder="Your Subject">
+            
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Typing......."></textarea>
+            
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+</main>
+
+<script src="J.JcontactValidation.js"></script>
+
+</body>
+</html>
+
